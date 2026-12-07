@@ -3302,14 +3302,6 @@
   topic: "Life"
   voice: "polite-mp3.mp3"
 
-- en: "Dry"
-  mm: "ခြောက်သွေ့သော"
-  img: "dry-image.jpg"
-  type: "Adjective"
-  unit: "Unit 9"
-  topic: "Life"
-  voice: "dry-mp3.mp3"
-
 - en: "Wet"
   mm: "စိုစွတ်သော"
   img: "wet-image.jpg"
@@ -3408,11 +3400,11 @@
 
 - en: "Lake"
   mm: "ရေကန်"
-  img: "Lake-image.jpg"
+  img: "lake-image.jpg"
   type: "Noun"
   unit: "Unit 9"
   topic: "Life"
-  voice: "Lake-mp3.mp3"
+  voice: "lake-mp3.mp3"
 
 - en: "Roundabout"
   mm: "အဝိုင်း"
